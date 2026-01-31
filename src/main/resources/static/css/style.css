@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f8f8f8;
+}
+
+/* MAIN CONTAINER */
+.container {
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+}
+
+/* LEFT IMAGE */
+.left {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.profile-img {
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* RIGHT CONTENT */
+.right {
+    flex: 1;
+}
+
+.right h1 {
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+.right h2 {
+    margin-bottom: 15px;
+}
+
+.right p {
+    max-width: 450px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* CIRCLE BUTTONS */
+.circle-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: none;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    bgcolor:grey;
+    font-family: Arial, sans-serif;
+}
+
+
+.circle:hover {
+    transform: scale(1.1);
+}
+
+.resume {
+    background-color: rgb(255, 128, 64);
+}
+
+.projects {
+    background-color: #ff3d2e;
+}
+
+.contact {
+    background-color: #7ee0e0;
+}
+
